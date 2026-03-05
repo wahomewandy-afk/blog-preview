@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="alert('hello');">
+    <h1>Hello</h1>
+    <SCript type="text/javascript">
+        alert("hello");
+
+    </SCript>
+
+    
+</body>
+</html>
